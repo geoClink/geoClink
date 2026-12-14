@@ -59,11 +59,11 @@
 <table width="100%">
   <tr>
     <td align="center" width="50%">
-      <a href="https://apps.apple.com/us/app/tally-time-tracker/id6775275483"><img src="https://georgeclinkscalesdev.com/assets/images/tallyios/tally_mockup_hand.jpg" width="88%" alt="Tally Time Tracker on iPhone" /></a>
+      <a href="https://apps.apple.com/us/app/tally-time-tracker/id6775275483"><img src="assets/readme/tally-store.png" width="100%" alt="Tally App Store screenshots: timer, weekly report and picking a client" /></a>
       <br><sub><b>Tally</b> — live on the App Store</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://apps.apple.com/us/app/coastcast/id6760917476"><img src="https://georgeclinkscalesdev.com/assets/images/coastcast/coastcast_mockup_hand.jpg" width="88%" alt="CoastCast on iPhone at a Lake Michigan beach" /></a>
+      <a href="https://apps.apple.com/us/app/coastcast/id6760917476"><img src="assets/readme/coastcast-screens.jpg" width="100%" alt="CoastCast screens: beaches near you, beach conditions and the weekly forecast" /></a>
       <br><sub><b>CoastCast</b> — live on the App Store</sub>
     </td>
   </tr>
