@@ -191,7 +191,7 @@ A multi-tenant SaaS platform with booking, payments, staff scheduling, loyalty, 
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#83](https://github.com/geoClink/portfolio/pull/83) in [geoClink/portfolio](https://github.com/geoClink/portfolio)
+1. 🎉 Merged PR [#152](https://github.com/geoClink/Stamped-A-City-Passport/pull/152) in [geoClink/Stamped-A-City-Passport](https://github.com/geoClink/Stamped-A-City-Passport)
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
