@@ -79,7 +79,7 @@
 
 ## 🏢 &nbsp;Client Work
 
-> **Real businesses, live in production — not demos.**
+> **Real businesses, not demos.**
 
 | &nbsp; | Client | What I built | Links |
 |---|---|---|---|
