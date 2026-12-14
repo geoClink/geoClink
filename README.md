@@ -1,14 +1,10 @@
 <div align="center">
 
-[![George Clinkscales Jr. — iOS & visionOS Engineer](assets/readme/banner.png)](https://georgeclinkscalesdev.com)
+[![George Clinkscales Jr. — Full-stack engineer in Detroit](assets/readme/banner.png)](https://georgeclinkscalesdev.com)
 
 <br>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&pause=1000&color=1A56DB&center=true&vCenter=true&width=600&lines=iOS+%26+visionOS+Engineer+%C2%B7+Detroit%2C+MI;Five+apps+on+the+App+Store;Building+for+Apple+Vision+Pro;MSU+Apple+Developer+Academy+%E2%80%94+Year+2)](https://georgeclinkscalesdev.com)
-
-<br>
-
-[![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-iOS%20%26%20Full%20Stack-2ea44f?style=for-the-badge)](https://linkedin.com/in/george-clinkscales)
+[![Open to Work](https://img.shields.io/badge/OPEN%20TO%20WORK-Full%20Stack%20%26%20Mobile-2ea44f?style=for-the-badge)](https://linkedin.com/in/george-clinkscales)
 &nbsp;
 [![Portfolio](https://img.shields.io/badge/PORTFOLIO-georgeclinkscalesdev.com-1a56db?style=for-the-badge&logo=safari&logoColor=white)](https://georgeclinkscalesdev.com)
 &nbsp;
@@ -22,11 +18,6 @@
 <br>
 <br>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/geoClink/geoClink/output/github-contribution-grid-snake-dark.svg" />
-  <img src="https://raw.githubusercontent.com/geoClink/geoClink/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
-</picture>
-
 </div>
 
 <br>
@@ -37,8 +28,9 @@
 
 | &nbsp; | Role | What I'm doing |
 |---|---|---|
+| 🧤 | **Founder** · [Mitten Made Software](https://mittenmadesoftware.com) | Running a Detroit studio that builds websites, apps and online ordering for Michigan businesses. Now building a custom ordering system for a Detroit restaurant in Django and Postgres, with Stripe Connect payments and a kitchen screen that prints tickets. |
 | 🥽 | **visionOS Developer** · MSU Apple Developer Academy, Renaissance Program | Building a Vision Pro healthcare app for a real clinical client with a team of 5, in visionOS, SwiftUI, and RealityKit. *Details confidential.* |
-| 🔩 | **Software Development Intern** · Sort-Tek Inspection Systems | Co-building an iPad inspection app for fastener sorting with on-device machine learning. The project is now an [MSU CSE senior capstone](https://capstone.cse.msu.edu/2026-08/projects/sort-tek/); I helped write the curriculum and advise the 5-student team. |
+| 🔩 | **Software Developer** · Sort-Tek Inspection Systems | Hired from my internship. Co-building an iPad inspection app for fastener sorting with on-device machine learning. The project is now an [MSU CSE senior capstone](https://capstone.cse.msu.edu/2026-08/projects/sort-tek/); I helped write the curriculum and advise the 5-student team. |
 
 <img src="assets/divider.svg" width="100%" alt="" />
 
@@ -91,6 +83,7 @@
 
 | &nbsp; | Client | What I built | Links |
 |---|---|---|---|
+| <img src="assets/readme/logo-grandrivergrill.png" width="36" alt="Grand River Grill logo" /> | **Grand River Grill** | Detroit restaurant — custom online ordering in Django and Postgres: a menu of more than 200 dishes with their options, pickup times, a kitchen screen with printed tickets, and Stripe Connect payments. In testing before launch. | [Case Study](https://georgeclinkscalesdev.com/grand-river-grill.html) |
 | <img src="assets/readme/logo-whitebear.png" width="36" alt="White Bear Harmonics logo" /> | **White Bear Harmonics** | Michigan energy healing and acupuncture practice — live and taking real bookings and payments on Small Business Suite. Onboarded with zero code changes. | [Live Site](https://whitebearharmonics.com) · [Case Study](https://georgeclinkscalesdev.com/wellness-co.html) |
 | <img src="assets/readme/logo-crystallake.png" width="36" alt="Crystal Lake Resort logo" /> | **Crystal Lake Resort** | Michigan lakefront resort with motel rooms and weekly cottages — direct bookings, Stripe checkout, and gift cards on Small Business Suite. | [Live Site](https://crystallakeresortmi.com) · [Case Study](https://georgeclinkscalesdev.com/inn-co.html) |
 | <img src="assets/readme/logo-tripsetta.png" width="36" alt="Tripsetta logo" /> | **Tripsetta** | Cross-platform engineer (part-time contract) — maintaining and shipping feature updates across the travel platform's iOS, Android, and web apps. | [Site](https://tripsetta.com) · [Case Study](https://georgeclinkscalesdev.com/tripsetta.html) |
@@ -202,7 +195,7 @@ A multi-tenant SaaS platform with booking, payments, staff scheduling, loyalty, 
 
 **Web & Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs" height="44" title="Node.js" alt="Node.js" /> <img src="https://skillicons.dev/icons?i=express" height="44" title="Express" alt="Express" /> <img src="https://skillicons.dev/icons?i=js" height="44" title="JavaScript" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=react" height="44" title="React" alt="React" /> <img src="https://skillicons.dev/icons?i=vite" height="44" title="Vite" alt="Vite" /> <img src="https://skillicons.dev/icons?i=html" height="44" title="HTML" alt="HTML" /> <img src="https://skillicons.dev/icons?i=css" height="44" title="CSS" alt="CSS" /> <img src="https://skillicons.dev/icons?i=py" height="44" title="Python" alt="Python" /> <img src="https://skillicons.dev/icons?i=fastapi" height="44" title="FastAPI" alt="FastAPI" /> <img src="https://skillicons.dev/icons?i=supabase" height="44" title="Supabase" alt="Supabase" /> <img src="https://skillicons.dev/icons?i=postgres" height="44" title="PostgreSQL" alt="PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=django" height="44" title="Django" alt="Django" /> <img src="https://skillicons.dev/icons?i=postgres" height="44" title="PostgreSQL" alt="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=nodejs" height="44" title="Node.js" alt="Node.js" /> <img src="https://skillicons.dev/icons?i=express" height="44" title="Express" alt="Express" /> <img src="https://skillicons.dev/icons?i=js" height="44" title="JavaScript" alt="JavaScript" /> <img src="https://skillicons.dev/icons?i=react" height="44" title="React" alt="React" /> <img src="https://skillicons.dev/icons?i=vite" height="44" title="Vite" alt="Vite" /> <img src="https://skillicons.dev/icons?i=html" height="44" title="HTML" alt="HTML" /> <img src="https://skillicons.dev/icons?i=css" height="44" title="CSS" alt="CSS" /> <img src="https://skillicons.dev/icons?i=py" height="44" title="Python" alt="Python" /> <img src="https://skillicons.dev/icons?i=fastapi" height="44" title="FastAPI" alt="FastAPI" /> <img src="https://skillicons.dev/icons?i=supabase" height="44" title="Supabase" alt="Supabase" /> <img src="https://skillicons.dev/icons?i=postgres" height="44" title="PostgreSQL" alt="PostgreSQL" />
 
 **iOS & Mobile**
 
