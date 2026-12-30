@@ -184,7 +184,7 @@ A multi-tenant SaaS platform with booking, payments, staff scheduling, loyalty, 
 ## ⚡ &nbsp;Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#13](https://github.com/geoClink/hoops-stats/pull/13) in [geoClink/hoops-stats](https://github.com/geoClink/hoops-stats)
+1. 🎉 Merged PR [#134](https://github.com/geoClink/portfolio/pull/134) in [geoClink/portfolio](https://github.com/geoClink/portfolio)
 <!--END_SECTION:activity-->
 
 <img src="assets/divider.svg" width="100%" alt="" />
