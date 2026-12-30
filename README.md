@@ -51,8 +51,8 @@
 | &nbsp; | App | Stack | Links |
 |---|---|---|---|
 | 🧈 | **Squishy Butter** · *A stick of butter you squish with your finger — real-time soft-body deformation in a custom GLSL vertex shader, 160+ collectible skins. One codebase shipped to iOS, Android, and the web, with a Supabase backend for purchases, push notifications, and an admin dashboard.* | GLSL · Three.js · Capacitor · Supabase · Stripe · RevenueCat | [App Store](https://apps.apple.com/us/app/squishy-butter/id6801368552) · [Google Play](https://play.google.com/store/apps/details?id=com.squishybutter.app) · [Web](https://squishybutter.app) · [Case Study](https://georgeclinkscalesdev.com/squishy-butter.html) |
-| ⏱ | **Tally — Time Tracker** · *Cross-platform SaaS — iPhone, Watch, native Mac app, React web dashboard, Android in closed testing. StoreKit + Stripe write the same `is_pro` flag. $9.99 one-time.* | SwiftUI · React · Supabase · StoreKit · Stripe | [App Store](https://apps.apple.com/us/app/tally-time-tracker/id6775275483) · [Web](https://tallytimetracker.com) · [GitHub](https://github.com/geoClink/tally-web) |
-| 🏛 | **Stamped! — City Passport** · *Collect digital passport stamps at architectural landmarks. Offline-first, VoiceOver, 8 languages, Apple Intelligence itinerary planner (iOS 26+).* | SwiftUI · UserDefaults · App Intents | [App Store](https://apps.apple.com/us/app/stamped-a-city-passport/id6759680336) · [GitHub](https://github.com/geoClink/Stamped-A-City-Passport) |
+| ⏱ | **Tally — Time Tracker** · *Cross-platform SaaS — iPhone, Watch, native Mac app, React web dashboard, Android in closed testing. StoreKit + Stripe write the same `is_pro` flag. $9.99 one-time.* | SwiftUI · React · Supabase · StoreKit · Stripe | [App Store](https://apps.apple.com/us/app/tally-time-tracker/id6775275483) · [Web](https://tallytimetracker.com) |
+| 🏛 | **Stamped! — City Passport** · *Collect digital passport stamps at architectural landmarks. Offline-first, VoiceOver, 8 languages, Apple Intelligence itinerary planner (iOS 26+).* | SwiftUI · UserDefaults · App Intents | [App Store](https://apps.apple.com/us/app/stamped-a-city-passport/id6759680336) |
 | 🏖 | **CoastCast — Beach Conditions** · *Real-time conditions for 54 Michigan beaches. XGBoost Crowd Meter on-device via CoreML. WidgetKit, Live Activities, Siri Shortcuts.* | SwiftUI · FastAPI · CoreML · XGBoost · WidgetKit | [App Store](https://apps.apple.com/us/app/coastcast/id6760917476) · [GitHub](https://github.com/jaidenhenley/MichiganAPIWeather) |
 | 🐦 | **TakeFlight — Bird Survival Game** · *5-in-1 survival game set on Belle Isle, Detroit. Custom SwiftUI joystick, Game Center leaderboards. Team of 5 at the Academy.* | SwiftUI · SpriteKit · SwiftData · Game Center | [App Store](https://apps.apple.com/us/app/takeflight-a-bird-life/id6758803964) · [GitHub](https://github.com/jaidenhenley/TakeFlight) |
 
@@ -88,7 +88,7 @@
 | <img src="assets/readme/logo-crystallake.png" width="36" alt="Crystal Lake Resort logo" /> | **Crystal Lake Resort** | Michigan lakefront resort with motel rooms and weekly cottages — direct bookings, Stripe checkout, and gift cards on Small Business Suite. | [Live Site](https://crystallakeresortmi.com) · [Case Study](https://georgeclinkscalesdev.com/inn-co.html) |
 | <img src="assets/readme/logo-tripsetta.png" width="36" alt="Tripsetta logo" /> | **Tripsetta** | Cross-platform engineer (part-time contract) — maintaining and shipping feature updates across the travel platform's iOS, Android, and web apps. | [Site](https://tripsetta.com) · [Case Study](https://georgeclinkscalesdev.com/tripsetta.html) |
 | <img src="assets/readme/logo-sorttek.png" width="36" alt="Sort-Tek logo" /> | **Sort-Tek Inspection Systems** | Bespoke marketing site for a Troy, MI ISO 9001:2015-certified fastener inspection company. 100/100 Lighthouse on mobile and desktop. | [Live Site](https://www.sort-tek.com) · [Case Study](https://georgeclinkscalesdev.com/sort-tek.html) |
-| <img src="assets/readme/logo-emmalee.png" width="36" alt="Emmalee Alexander logo" /> | **Emmalee Alexander · Print Design** | Portfolio site for a Frankfort, MI print designer — filterable work gallery, pricing, reviews, and a no-code admin panel. Vanilla HTML/CSS/JS. | [Case Study](https://georgeclinkscalesdev.com/emmalee-print-design.html) |
+| <img src="assets/readme/logo-emmalee.png" width="36" alt="Emmalee Alexander logo" /> | **Emmalee Alexander · Print Design** | Portfolio site for a Frankfort, MI print designer — filterable work gallery, pricing, reviews, and a no-code admin panel. Vanilla HTML/CSS/JS. |  |
 
 <table width="100%">
   <tr>
@@ -107,7 +107,7 @@
       <br><sub><b>Sort-Tek Inspection Systems</b> — 100/100 Lighthouse</sub>
     </td>
     <td align="center" width="50%">
-      <a href="https://georgeclinkscalesdev.com/emmalee-print-design.html"><img src="https://georgeclinkscalesdev.com/assets/images/emmalee-portfolio/screenshot-home.png" alt="Emmalee Alexander print design portfolio" /></a>
+      <img src="https://georgeclinkscalesdev.com/assets/images/emmalee-portfolio/screenshot-home.png" alt="Emmalee Alexander print design portfolio" />
       <br><sub><b>Emmalee Alexander</b> — print designer portfolio</sub>
     </td>
   </tr>
@@ -127,7 +127,7 @@ A multi-tenant SaaS platform with booking, payments, staff scheduling, loyalty, 
 
 | &nbsp; | Project | What it does | Links |
 |---|---|---|---|
-| 🎂 | **The Bakery Co.** | Ordering platform — menu CMS, inventory, loyalty, gift cards, subscriptions, webhook-first Stripe checkout. MCP server lets customers order through Claude. | [Demo](https://the-bakery-co.vercel.app) · [Case Study](https://georgeclinkscalesdev.com/bakery-spec.html) |
+| 🎂 | **The Bakery Co.** | Ordering platform — menu CMS, inventory, loyalty, gift cards, subscriptions, webhook-first Stripe checkout. MCP server lets customers order through Claude. | [Demo](https://the-bakery-co-platform.vercel.app) · [Case Study](https://georgeclinkscalesdev.com/bakery-spec.html) |
 | 🌿 | **The Wellness Co.** | Booking platform — Stripe checkout, tiered refund logic via UUID cancel tokens, JWT-protected admin. The template White Bear Harmonics runs on. | [Demo](https://the-wellness-co.vercel.app) · [Case Study](https://georgeclinkscalesdev.com/wellness-co.html) |
 | 🏨 | **The Inn Co.** | Hotel booking — per-room availability calendar, Stripe checkout, admin dashboard with bookings, revenue, and occupancy tracking. The template Crystal Lake Resort runs on. | [Demo](https://the-inn-co.vercel.app) · [Case Study](https://georgeclinkscalesdev.com/inn-co.html) |
 | 🍺 | **The Sports Bar Co.** | Reservations and events — table booking writes to Supabase, events calendar is owner-managed, party inquiries route to inbox. | [Demo](https://the-sports-bar.vercel.app) · [Case Study](https://georgeclinkscalesdev.com/sports-bar-co.html) |
@@ -137,7 +137,7 @@ A multi-tenant SaaS platform with booking, payments, staff scheduling, loyalty, 
 <table width="100%">
   <tr>
     <td align="center" width="34%">
-      <a href="https://the-bakery-co.vercel.app"><img src="https://georgeclinkscalesdev.com/assets/images/thebakeryco/screenshot-home.png" alt="The Bakery Co. homepage" /></a>
+      <a href="https://the-bakery-co-platform.vercel.app"><img src="https://georgeclinkscalesdev.com/assets/images/thebakeryco/screenshot-home.png" alt="The Bakery Co. homepage" /></a>
       <br><sub><b>The Bakery Co.</b></sub>
     </td>
     <td align="center" width="33%">
